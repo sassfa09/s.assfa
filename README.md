@@ -1,118 +1,102 @@
-<h1 align="center">Hi there, I'm Salma 👋</h1>
-<h3 align="center">Computer Science Student | AI & Data Science Enthusiast | Software Engineer in the making</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications+%F0%9F%A4%96;Exploring+Data+Science+%26+ML+%F0%9F%93%8A;Full-Stack+Developer+%F0%9F%92%BB;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
-
----
-
-### 🧠 About Me
-
-I'm a Computer Science student passionate about **Artificial Intelligence**, **Data Science**, and **Software Engineering**. I love turning ideas into practical software — whether it's an AI-powered application, a backend system, or a full-stack project.
-
-Currently, I'm deepening my knowledge in **AI, Machine Learning, and Data Engineering** while continuously sharpening my software development skills through hands-on projects.
-
-- 🔭 Currently building projects in AI & Full-Stack development
-- 🌱 Currently learning Deep Learning, Computer Vision & NLP
-- 👯 Open to collaborating on AI, Data Science, and Open Source projects
-- 💬 Ask me about Python, React, or Machine Learning
-- 📫 Reach me on LinkedIn
-
----
-
-### 🚀 What I'm Interested In
-
-| | |
-|---|---|
-| 🤖 | Artificial Intelligence & Machine Learning |
-| 📊 | Data Science & Data Engineering |
-| 💻 | Backend & Full-Stack Development |
-| 🌐 | Open Source |
-| ☁️ | Cloud & DevOps |
-| 🎮 | Game Development *(future goal)* |
-
----
-
-### 🛠 Tech Stack
-
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%20There,%20I'm%20Salma%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8A5CF5&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%F0%9F%8E%93;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Data+Science+%26+Data+Engineering+%F0%9F%93%8A;Full-Stack+%26+Backend+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Real+Software+%E2%9C%A8" alt="Typing SVG" />
+</div>
+<br>
+## 🧠 About Me
+ 
+```python
+class Salma:
+    def __init__(self):
+        self.role = "Computer Science Student"
+        self.passions = ["Artificial Intelligence", "Data Science", "Software Engineering"]
+        self.mindset = "Learn by building, understand by shipping"
+ 
+    def what_i_do(self):
+        return "I turn ideas into practical software — AI apps, backend systems, full-stack projects."
+ 
+    def currently_exploring(self):
+        return ["Machine Learning", "Deep Learning", "Data Engineering", "Cloud Technologies"]
+```
+ 
+- 🔭 Building projects that mix **AI, data, and clean engineering**
+- 🌱 Deepening my skills in **Machine Learning, Deep Learning & Data Engineering**
+- 🤝 Open to collaborating on **AI, Data Science & Open Source** projects
+- 💬 Ask me about **Python, React, or Machine Learning**
+- ⚡ Fun fact: I learn best by breaking things and rebuilding them better
+<br>
+## 🚀 What I'm Interested In
+ 
+<div align="center">
+| 🤖 AI & ML | 📊 Data Science | 💻 Full-Stack | ☁️ Cloud & DevOps | 🌐 Open Source | 🎮 Game Dev *(next goal)* |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+ 
+</div>
+<br>
+## 🛠 Tech Stack
+ 
+<div align="center">
 **Languages**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
+<br>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,php&theme=dark" />
+ 
 **Backend**
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20APIs-FF6C37?style=flat-square&logo=fastapi&logoColor=white)
-
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" />
+ 
 **Frontend**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
+<br>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" />
+ 
 **Databases**
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
+<br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
+ 
 **Data & AI**
-
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### 🌱 Currently Learning
-
-- Machine Learning & Deep Learning
-- Computer Vision
-- Natural Language Processing
-- Cloud Technologies
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sassfa09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sassfa09&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sassfa09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 🤝 Let's Connect
-
-I'm always interested in collaborating with developers, researchers, and students who enjoy building useful technology and solving interesting problems.
-
-<p align="left">
-  <a href="www.linkedin.com/in/salma-assfars" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center"><i>⭐️ From <a href="https://github.com/sassfa09">sassfa09</a> — feel free to explore my repositories!</i></p>
+<br>
+<img src="https://skillicons.dev/icons?i=python,sklearn,plotly&theme=dark" />
+<img src="https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+ 
+**Tools & Platforms**
+<br>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=dark" />
+ 
+</div>
+<br>
+## 🌱 Currently Learning
+ 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,aws&theme=dark" />
+</div>
+<br>
+- 🧬 Machine Learning & Deep Learning
+- 👁️ Computer Vision
+- 🗣️ Natural Language Processing
+- ☁️ Cloud Technologies
+<br>
+## 📊 GitHub Stats
+ 
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sassfa09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sassfa09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sassfa09&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sassfa09&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%"/>
+</div>
+<br>
+## 🤝 Let's Connect
+ 
+<div align="center">
+I'm always excited to collaborate with developers, researchers, and students who love building useful technology and solving interesting problems. Let's create something great together!
+ 
+<a href="https://www.linkedin.com/in/salma-assfars" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/sassfa09" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<br><br>
+ 
+<img src="https://komarev.com/ghpvc/?username=sassfa09&label=Profile%20Views&color=8A5CF5&style=flat" alt="Profile Views" />
+</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
