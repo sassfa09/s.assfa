@@ -31,11 +31,11 @@ Machine Learning · Deep Learning · Computer Vision · NLP · Cloud Technologie
 ### 📈 GitHub Stats
  
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sassfa09&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sassfa09&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sassfa09&theme=tokyonight&hide_border=true" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sassfa09&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/sassfa09?label=Followers&style=for-the-badge&color=8A5CF5" />
+  <img src="https://img.shields.io/github/stars/sassfa09?label=Stars&style=for-the-badge&color=8A5CF5" />
 </p>
 ### 🤝 Let's Connect
  
